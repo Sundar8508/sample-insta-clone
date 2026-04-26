@@ -1,0 +1,123 @@
+{
+  "posts": [
+    {
+      "id": "1",
+      "user": {
+        "username": "sundar",
+        "profilePic": "src/assets/profilepic.1.avif"
+      },
+      "image": "https://picsum.photos/500/500?random=1",
+      "caption": "Enjoying the sunset 🌅",
+      "likes": 245,
+      "comments": [
+        {
+          "id": 1,
+          "username": "alex",
+          "text": "Nice view 😍"
+        },
+        {
+          "id": 2,
+          "username": "sam",
+          "text": "Where is this place?"
+        }
+      ],
+      "createdAt": "2026-04-20T10:30:00Z"
+    },
+    {
+      "id": "2",
+      "user": {
+        "username": "sydney sweny",
+        "profilePic": "src/assets/profilepic.2.jpg"
+      },
+      "image": "https://picsum.photos/500/500?random=2",
+      "caption": "Workout done 💪",
+      "likes": 320,
+      "comments": [
+        {
+          "id": 1,
+          "username": "john_doe",
+          "text": "Great job!"
+        }
+      ],
+      "createdAt": "2026-04-20T12:00:00Z"
+    },
+    {
+      "id": "3",
+      "user": {
+        "username": "shadow",
+        "profilePic": "src/assets/profilepic.3.jpg"
+      },
+      "image": "https://picsum.photos/500/500?random=3",
+      "caption": "Beach vibes 🏖️",
+      "likes": 540,
+      "comments": [],
+      "createdAt": "2026-04-19T18:45:00Z"
+    }
+  ],
+  "profile": {
+    "id": 1,
+    "username": "virat baai",
+    "profilePic": "src/assets/profilepic.1.avif"
+  },
+  "suggestions": [
+    {
+      "id": "1",
+      "username": "alex",
+      "profilePic": "src/assets/profilepic.2.jpg"
+    },
+    {
+      "id": "2",
+      "username": "sam",
+      "profilePic": "src/assets/profilepic.2.jpg"
+    },
+    {
+      "id": "3",
+      "username": "john_doe",
+      "profilePic": "src/assets/profilepic.3.jpg"
+    },
+    {
+      "id": "4",
+      "username": "peter",
+      "profilePic": "src/assets/profilepic.2.jpg"
+    },
+    {
+      "id": "5",
+      "username": "lisa",
+      "profilePic": "src/assets/profilepic.3.jpg"
+    }
+  ],
+  "story": [
+    {
+      "id": "1",
+      "user": {
+        "username": " bros_82",
+        "profilePic": "src/assets/profilepic.1.avif"
+      },
+      "image": "/story1.jpg"
+    },
+    {
+      "id": "2",
+      "user": {
+        "username": "sydney sweny",
+        "profilePic": "src/assets/profilepic.2.jpg"
+      },
+      "image": "/story2.webp"
+    },
+    {
+      "id": "3",
+      "user": {
+        "username": "shadow",
+        "profilePic": "src/assets/profilepic.3.jpg"
+      },
+      "image": "/story3.jpg"
+    }
+  ],
+  "followers": [
+    {
+      "id": "1",
+      "username": "surya",
+      "profilePic": "src/assets/profilepic.2.jpg"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
